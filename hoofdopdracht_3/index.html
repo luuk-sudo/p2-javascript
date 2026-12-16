@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toekomsttoets</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section id="question-screen" class="screen">
+            <h1>Stel een vraag over je toekomst</h1>
+            <form id="question-form">
+                <label for="question-input">Jouw vraag</label>
+                <input
+                    id="question-input"
+                    name="question"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Bijvoorbeeld: Word ik gelukkig?"
+                >
+                <p id="error-message" class="error" aria-live="polite"></p>
+                <button type="submit">Ontdek jouw antwoord</button>
+            </form>
+        </section>
+
+        <section id="answer-screen" class="screen hidden" aria-live="polite">
+            <h1>Jouw antwoord</h1>
+            <p id="question-output" class="question-output"></p>
+            <p id="answer-output" class="answer-output"></p>
+            <button id="again-button" type="button">Opnieuw beginnen</button>
+        </section>
+    </main>
+</body>
+</html>
